@@ -1,0 +1,1562 @@
+[
+  {
+    "inf": "be",
+    "ps": "was/were",
+    "pp": "been",
+    "forms": [
+      "be",
+      "was/were",
+      "been"
+    ],
+    "pl": "być",
+    "example_en": "She has been here all day.",
+    "example_pl": "Ona była tu cały dzień."
+  },
+  {
+    "inf": "become",
+    "ps": "became",
+    "pp": "become",
+    "forms": [
+      "become",
+      "became",
+      "become"
+    ],
+    "pl": "stawać się",
+    "example_en": "He became a doctor.",
+    "example_pl": "On został lekarzem."
+  },
+  {
+    "inf": "begin",
+    "ps": "began",
+    "pp": "begun",
+    "forms": [
+      "begin",
+      "began",
+      "begun"
+    ],
+    "pl": "zaczynać",
+    "example_en": "They began the meeting at nine.",
+    "example_pl": "Oni zaczęli spotkanie o dziewiątej."
+  },
+  {
+    "inf": "break",
+    "ps": "broke",
+    "pp": "broken",
+    "forms": [
+      "break",
+      "broke",
+      "broken"
+    ],
+    "pl": "łamać",
+    "example_en": "I broke my phone yesterday.",
+    "example_pl": "Złamałem wczoraj telefon."
+  },
+  {
+    "inf": "bring",
+    "ps": "brought",
+    "pp": "brought",
+    "forms": [
+      "bring",
+      "brought",
+      "brought"
+    ],
+    "pl": "przynosić",
+    "example_en": "She brought cake to the party.",
+    "example_pl": "Ona przyniosła ciasto na przyjęcie."
+  },
+  {
+    "inf": "build",
+    "ps": "built",
+    "pp": "built",
+    "forms": [
+      "build",
+      "built",
+      "built"
+    ],
+    "pl": "budować",
+    "example_en": "They built a new bridge.",
+    "example_pl": "Zbudowali nowy most."
+  },
+  {
+    "inf": "buy",
+    "ps": "bought",
+    "pp": "bought",
+    "forms": [
+      "buy",
+      "bought",
+      "bought"
+    ],
+    "pl": "kupować",
+    "example_en": "He bought a new laptop.",
+    "example_pl": "On kupił nowy laptop."
+  },
+  {
+    "inf": "catch",
+    "ps": "caught",
+    "pp": "caught",
+    "forms": [
+      "catch",
+      "caught",
+      "caught"
+    ],
+    "pl": "łapać",
+    "example_en": "She caught the ball.",
+    "example_pl": "Ona złapała piłkę."
+  },
+  {
+    "inf": "choose",
+    "ps": "chose",
+    "pp": "chosen",
+    "forms": [
+      "choose",
+      "chose",
+      "chosen"
+    ],
+    "pl": "wybierać",
+    "example_en": "He chose the blue shirt.",
+    "example_pl": "On wybrał niebieską koszulę."
+  },
+  {
+    "inf": "come",
+    "ps": "came",
+    "pp": "come",
+    "forms": [
+      "come",
+      "came",
+      "come"
+    ],
+    "pl": "przyjść",
+    "example_en": "She came home late.",
+    "example_pl": "Ona przyszła do domu późno."
+  },
+  {
+    "inf": "cost",
+    "ps": "cost",
+    "pp": "cost",
+    "forms": [
+      "cost",
+      "cost",
+      "cost"
+    ],
+    "pl": "kosztować",
+    "example_en": "The book cost ten dollars.",
+    "example_pl": "Książka kosztowała dziesięć dolarów."
+  },
+  {
+    "inf": "cut",
+    "ps": "cut",
+    "pp": "cut",
+    "forms": [
+      "cut",
+      "cut",
+      "cut"
+    ],
+    "pl": "ciąć",
+    "example_en": "He cut the paper.",
+    "example_pl": "On przeciął papier."
+  },
+  {
+    "inf": "do",
+    "ps": "did",
+    "pp": "done",
+    "forms": [
+      "do",
+      "did",
+      "done"
+    ],
+    "pl": "robić",
+    "example_en": "They did their homework.",
+    "example_pl": "Oni odrobili pracę domową."
+  },
+  {
+    "inf": "draw",
+    "ps": "drew",
+    "pp": "drawn",
+    "forms": [
+      "draw",
+      "drew",
+      "drawn"
+    ],
+    "pl": "rysować",
+    "example_en": "She drew a picture.",
+    "example_pl": "Ona narysowała obrazek."
+  },
+  {
+    "inf": "drink",
+    "ps": "drank",
+    "pp": "drunk",
+    "forms": [
+      "drink",
+      "drank",
+      "drunk"
+    ],
+    "pl": "pić",
+    "example_en": "He drank water.",
+    "example_pl": "On wypił wodę."
+  },
+  {
+    "inf": "drive",
+    "ps": "drove",
+    "pp": "driven",
+    "forms": [
+      "drive",
+      "drove",
+      "driven"
+    ],
+    "pl": "prowadzić",
+    "example_en": "She drove to the city.",
+    "example_pl": "Ona pojechała do miasta."
+  },
+  {
+    "inf": "eat",
+    "ps": "ate",
+    "pp": "eaten",
+    "forms": [
+      "eat",
+      "ate",
+      "eaten"
+    ],
+    "pl": "jeść",
+    "example_en": "We ate lunch together.",
+    "example_pl": "Zjedliśmy obiad razem."
+  },
+  {
+    "inf": "fall",
+    "ps": "fell",
+    "pp": "fallen",
+    "forms": [
+      "fall",
+      "fell",
+      "fallen"
+    ],
+    "pl": "upaść",
+    "example_en": "The leaf fell from the tree.",
+    "example_pl": "Liść spadł z drzewa."
+  },
+  {
+    "inf": "feed",
+    "ps": "fed",
+    "pp": "fed",
+    "forms": [
+      "feed",
+      "fed",
+      "fed"
+    ],
+    "pl": "karmić",
+    "example_en": "He fed the cat.",
+    "example_pl": "On nakarmił kota."
+  },
+  {
+    "inf": "feel",
+    "ps": "felt",
+    "pp": "felt",
+    "forms": [
+      "feel",
+      "felt",
+      "felt"
+    ],
+    "pl": "czuć",
+    "example_en": "I felt happy.",
+    "example_pl": "Czułem się szczęśliwy."
+  },
+  {
+    "inf": "find",
+    "ps": "found",
+    "pp": "found",
+    "forms": [
+      "find",
+      "found",
+      "found"
+    ],
+    "pl": "znaleźć",
+    "example_en": "She found her keys.",
+    "example_pl": "Ona znalazła swoje klucze."
+  },
+  {
+    "inf": "fly",
+    "ps": "flew",
+    "pp": "flown",
+    "forms": [
+      "fly",
+      "flew",
+      "flown"
+    ],
+    "pl": "latać",
+    "example_en": "The plane flew to Paris.",
+    "example_pl": "Samolot poleciał do Paryża."
+  },
+  {
+    "inf": "forget",
+    "ps": "forgot",
+    "pp": "forgotten",
+    "forms": [
+      "forget",
+      "forgot",
+      "forgotten"
+    ],
+    "pl": "zapominać",
+    "example_en": "He forgot her birthday.",
+    "example_pl": "On zapomniał o jej urodzinach."
+  },
+  {
+    "inf": "get",
+    "ps": "got",
+    "pp": "got",
+    "forms": [
+      "get",
+      "got",
+      "got"
+    ],
+    "pl": "dostawać",
+    "example_en": "I got a letter today.",
+    "example_pl": "Dostałem dziś list."
+  },
+  {
+    "inf": "give",
+    "ps": "gave",
+    "pp": "given",
+    "forms": [
+      "give",
+      "gave",
+      "given"
+    ],
+    "pl": "dawać",
+    "example_en": "She gave me a present.",
+    "example_pl": "Ona dała mi prezent."
+  },
+  {
+    "inf": "go",
+    "ps": "went",
+    "pp": "gone",
+    "forms": [
+      "go",
+      "went",
+      "gone"
+    ],
+    "pl": "iść",
+    "example_en": "We went to the beach.",
+    "example_pl": "Poszliśmy na plażę."
+  },
+  {
+    "inf": "grow",
+    "ps": "grew",
+    "pp": "grown",
+    "forms": [
+      "grow",
+      "grew",
+      "grown"
+    ],
+    "pl": "rosnąć",
+    "example_en": "The plant grew quickly.",
+    "example_pl": "Roślina szybko urosła."
+  },
+  {
+    "inf": "have",
+    "ps": "had",
+    "pp": "had",
+    "forms": [
+      "have",
+      "had",
+      "had"
+    ],
+    "pl": "mieć",
+    "example_en": "They had dinner at six.",
+    "example_pl": "Oni zjedli kolację o szóstej."
+  },
+  {
+    "inf": "hear",
+    "ps": "heard",
+    "pp": "heard",
+    "forms": [
+      "hear",
+      "heard",
+      "heard"
+    ],
+    "pl": "słyszeć",
+    "example_en": "I heard a noise.",
+    "example_pl": "Usłyszałem hałas."
+  },
+  {
+    "inf": "hold",
+    "ps": "held",
+    "pp": "held",
+    "forms": [
+      "hold",
+      "held",
+      "held"
+    ],
+    "pl": "trzymać",
+    "example_en": "He held the baby.",
+    "example_pl": "On trzymał dziecko."
+  },
+  {
+    "inf": "keep",
+    "ps": "kept",
+    "pp": "kept",
+    "forms": [
+      "keep",
+      "kept",
+      "kept"
+    ],
+    "pl": "zachować",
+    "example_en": "She kept the letter.",
+    "example_pl": "Ona zachowała list."
+  },
+  {
+    "inf": "know",
+    "ps": "knew",
+    "pp": "known",
+    "forms": [
+      "know",
+      "knew",
+      "known"
+    ],
+    "pl": "wiedzieć",
+    "example_en": "I knew the answer.",
+    "example_pl": "Znałem odpowiedź."
+  },
+  {
+    "inf": "leave",
+    "ps": "left",
+    "pp": "left",
+    "forms": [
+      "leave",
+      "left",
+      "left"
+    ],
+    "pl": "opuszczać",
+    "example_en": "He left the room.",
+    "example_pl": "On opuścił pokój."
+  },
+  {
+    "inf": "lend",
+    "ps": "lent",
+    "pp": "lent",
+    "forms": [
+      "lend",
+      "lent",
+      "lent"
+    ],
+    "pl": "pożyczyć",
+    "example_en": "She lent me a book.",
+    "example_pl": "Ona pożyczyła mi książkę."
+  },
+  {
+    "inf": "let",
+    "ps": "let",
+    "pp": "let",
+    "forms": [
+      "let",
+      "let",
+      "let"
+    ],
+    "pl": "pozwolić",
+    "example_en": "They let him go.",
+    "example_pl": "Pozwolili mu iść."
+  },
+  {
+    "inf": "lie",
+    "ps": "lay",
+    "pp": "lain",
+    "forms": [
+      "lie",
+      "lay",
+      "lain"
+    ],
+    "pl": "leżeć",
+    "example_en": "He lay on the sofa.",
+    "example_pl": "Leżał na sofie."
+  },
+  {
+    "inf": "lose",
+    "ps": "lost",
+    "pp": "lost",
+    "forms": [
+      "lose",
+      "lost",
+      "lost"
+    ],
+    "pl": "gubić",
+    "example_en": "I lost my wallet.",
+    "example_pl": "Zgubiłem portfel."
+  },
+  {
+    "inf": "make",
+    "ps": "made",
+    "pp": "made",
+    "forms": [
+      "make",
+      "made",
+      "made"
+    ],
+    "pl": "robić",
+    "example_en": "She made a cake.",
+    "example_pl": "Ona zrobiła ciasto."
+  },
+  {
+    "inf": "mean",
+    "ps": "meant",
+    "pp": "meant",
+    "forms": [
+      "mean",
+      "meant",
+      "meant"
+    ],
+    "pl": "oznaczać",
+    "example_en": "What does this word mean?",
+    "example_pl": "Co znaczy to słowo?"
+  },
+  {
+    "inf": "meet",
+    "ps": "met",
+    "pp": "met",
+    "forms": [
+      "meet",
+      "met",
+      "met"
+    ],
+    "pl": "spotykać",
+    "example_en": "We met at the station.",
+    "example_pl": "Spotkaliśmy się na dworcu."
+  },
+  {
+    "inf": "pay",
+    "ps": "paid",
+    "pp": "paid",
+    "forms": [
+      "pay",
+      "paid",
+      "paid"
+    ],
+    "pl": "płacić",
+    "example_en": "He paid the bill.",
+    "example_pl": "On zapłacił rachunek."
+  },
+  {
+    "inf": "put",
+    "ps": "put",
+    "pp": "put",
+    "forms": [
+      "put",
+      "put",
+      "put"
+    ],
+    "pl": "kłaść",
+    "example_en": "She put the book on the table.",
+    "example_pl": "Ona położyła książkę na stole."
+  },
+  {
+    "inf": "read",
+    "ps": "read",
+    "pp": "read",
+    "forms": [
+      "read",
+      "read",
+      "read"
+    ],
+    "pl": "czytać",
+    "example_en": "I read a book yesterday.",
+    "example_pl": "Czytałem wczoraj książkę."
+  },
+  {
+    "inf": "ride",
+    "ps": "rode",
+    "pp": "ridden",
+    "forms": [
+      "ride",
+      "rode",
+      "ridden"
+    ],
+    "pl": "jeździć",
+    "example_en": "He rode his bike.",
+    "example_pl": "On jechał rowerem."
+  },
+  {
+    "inf": "ring",
+    "ps": "rang",
+    "pp": "rung",
+    "forms": [
+      "ring",
+      "rang",
+      "rung"
+    ],
+    "pl": "dzwonić",
+    "example_en": "The phone rang.",
+    "example_pl": "Telefon zadzwonił."
+  },
+  {
+    "inf": "run",
+    "ps": "ran",
+    "pp": "run",
+    "forms": [
+      "run",
+      "ran",
+      "run"
+    ],
+    "pl": "biegać",
+    "example_en": "She ran fast.",
+    "example_pl": "Ona biegała szybko."
+  },
+  {
+    "inf": "say",
+    "ps": "said",
+    "pp": "said",
+    "forms": [
+      "say",
+      "said",
+      "said"
+    ],
+    "pl": "mówić",
+    "example_en": "He said hello.",
+    "example_pl": "On powiedział cześć."
+  },
+  {
+    "inf": "see",
+    "ps": "saw",
+    "pp": "seen",
+    "forms": [
+      "see",
+      "saw",
+      "seen"
+    ],
+    "pl": "widzieć",
+    "example_en": "I saw a movie.",
+    "example_pl": "Widziałem film."
+  },
+  {
+    "inf": "sell",
+    "ps": "sold",
+    "pp": "sold",
+    "forms": [
+      "sell",
+      "sold",
+      "sold"
+    ],
+    "pl": "sprzedawać",
+    "example_en": "She sold her car.",
+    "example_pl": "Ona sprzedała swój samochód."
+  },
+  {
+    "inf": "send",
+    "ps": "sent",
+    "pp": "sent",
+    "forms": [
+      "send",
+      "sent",
+      "sent"
+    ],
+    "pl": "wysyłać",
+    "example_en": "He sent a postcard.",
+    "example_pl": "On wysłał pocztówkę."
+  },
+  {
+    "inf": "set",
+    "ps": "set",
+    "pp": "set",
+    "forms": [
+      "set",
+      "set",
+      "set"
+    ],
+    "pl": "ustawić",
+    "example_en": "She set the table.",
+    "example_pl": "Ona nakryła do stołu."
+  },
+  {
+    "inf": "shake",
+    "ps": "shook",
+    "pp": "shaken",
+    "forms": [
+      "shake",
+      "shook",
+      "shaken"
+    ],
+    "pl": "trząść",
+    "example_en": "He shook his head.",
+    "example_pl": "On potrząsnął głową."
+  },
+  {
+    "inf": "shine",
+    "ps": "shone",
+    "pp": "shone",
+    "forms": [
+      "shine",
+      "shone",
+      "shone"
+    ],
+    "pl": "świecić",
+    "example_en": "The sun shone brightly.",
+    "example_pl": "Słońce świeciło jasno."
+  },
+  {
+    "inf": "shoot",
+    "ps": "shot",
+    "pp": "shot",
+    "forms": [
+      "shoot",
+      "shot",
+      "shot"
+    ],
+    "pl": "strzelać",
+    "example_en": "He shot the ball.",
+    "example_pl": "On strzelił piłkę."
+  },
+  {
+    "inf": "show",
+    "ps": "showed",
+    "pp": "shown",
+    "forms": [
+      "show",
+      "showed",
+      "shown"
+    ],
+    "pl": "pokazywać",
+    "example_en": "She showed me the photo.",
+    "example_pl": "Ona pokazała mi zdjęcie."
+  },
+  {
+    "inf": "shut",
+    "ps": "shut",
+    "pp": "shut",
+    "forms": [
+      "shut",
+      "shut",
+      "shut"
+    ],
+    "pl": "zamykać",
+    "example_en": "Please shut the door.",
+    "example_pl": "Proszę zamknąć drzwi."
+  },
+  {
+    "inf": "sing",
+    "ps": "sang",
+    "pp": "sung",
+    "forms": [
+      "sing",
+      "sang",
+      "sung"
+    ],
+    "pl": "śpiewać",
+    "example_en": "She sang beautifully.",
+    "example_pl": "Ona pięknie śpiewała."
+  },
+  {
+    "inf": "sit",
+    "ps": "sat",
+    "pp": "sat",
+    "forms": [
+      "sit",
+      "sat",
+      "sat"
+    ],
+    "pl": "siadać",
+    "example_en": "He sat by the window.",
+    "example_pl": "Usiadł przy oknie."
+  },
+  {
+    "inf": "sleep",
+    "ps": "slept",
+    "pp": "slept",
+    "forms": [
+      "sleep",
+      "slept",
+      "slept"
+    ],
+    "pl": "spać",
+    "example_en": "I slept for eight hours.",
+    "example_pl": "Spałem osiem godzin."
+  },
+  {
+    "inf": "speak",
+    "ps": "spoke",
+    "pp": "spoken",
+    "forms": [
+      "speak",
+      "spoke",
+      "spoken"
+    ],
+    "pl": "mówić",
+    "example_en": "She spoke clearly.",
+    "example_pl": "Ona mówiła wyraźnie."
+  },
+  {
+    "inf": "spend",
+    "ps": "spent",
+    "pp": "spent",
+    "forms": [
+      "spend",
+      "spent",
+      "spent"
+    ],
+    "pl": "wydawać",
+    "example_en": "He spent all his money.",
+    "example_pl": "Wydal wszystkie swoje pieniądze."
+  },
+  {
+    "inf": "stand",
+    "ps": "stood",
+    "pp": "stood",
+    "forms": [
+      "stand",
+      "stood",
+      "stood"
+    ],
+    "pl": "stać",
+    "example_en": "He stood up.",
+    "example_pl": "On wstał."
+  },
+  {
+    "inf": "steal",
+    "ps": "stole",
+    "pp": "stolen",
+    "forms": [
+      "steal",
+      "stole",
+      "stolen"
+    ],
+    "pl": "kraść",
+    "example_en": "Someone stole my bag.",
+    "example_pl": "Ktoś ukradł moją torbę."
+  },
+  {
+    "inf": "swim",
+    "ps": "swam",
+    "pp": "swum",
+    "forms": [
+      "swim",
+      "swam",
+      "swum"
+    ],
+    "pl": "pływać",
+    "example_en": "We swam in the lake.",
+    "example_pl": "Pływaliśmy w jeziorze."
+  },
+  {
+    "inf": "take",
+    "ps": "took",
+    "pp": "taken",
+    "forms": [
+      "take",
+      "took",
+      "taken"
+    ],
+    "pl": "brać",
+    "example_en": "She took a photo.",
+    "example_pl": "Ona zrobiła zdjęcie."
+  },
+  {
+    "inf": "teach",
+    "ps": "taught",
+    "pp": "taught",
+    "forms": [
+      "teach",
+      "taught",
+      "taught"
+    ],
+    "pl": "uczyć",
+    "example_en": "He taught English.",
+    "example_pl": "On uczył angielskiego."
+  },
+  {
+    "inf": "tell",
+    "ps": "told",
+    "pp": "told",
+    "forms": [
+      "tell",
+      "told",
+      "told"
+    ],
+    "pl": "opowiadać",
+    "example_en": "She told a story.",
+    "example_pl": "Ona opowiedziała historię."
+  },
+  {
+    "inf": "think",
+    "ps": "thought",
+    "pp": "thought",
+    "forms": [
+      "think",
+      "thought",
+      "thought"
+    ],
+    "pl": "myśleć",
+    "example_en": "I thought about it.",
+    "example_pl": "Myślałem o tym."
+  },
+  {
+    "inf": "throw",
+    "ps": "threw",
+    "pp": "thrown",
+    "forms": [
+      "throw",
+      "threw",
+      "thrown"
+    ],
+    "pl": "rzucać",
+    "example_en": "He threw the ball.",
+    "example_pl": "On rzucił piłkę."
+  },
+  {
+    "inf": "understand",
+    "ps": "understood",
+    "pp": "understood",
+    "forms": [
+      "understand",
+      "understood",
+      "understood"
+    ],
+    "pl": "rozumieć",
+    "example_en": "They understood the problem.",
+    "example_pl": "Zrozumieli problem."
+  },
+  {
+    "inf": "wake",
+    "ps": "woke",
+    "pp": "woken",
+    "forms": [
+      "wake",
+      "woke",
+      "woken"
+    ],
+    "pl": "budzić się",
+    "example_en": "I woke up early.",
+    "example_pl": "Obudziłem się wcześnie."
+  },
+  {
+    "inf": "wear",
+    "ps": "wore",
+    "pp": "worn",
+    "forms": [
+      "wear",
+      "wore",
+      "worn"
+    ],
+    "pl": "nosić",
+    "example_en": "He wore a coat.",
+    "example_pl": "On nosił płaszcz."
+  },
+  {
+    "inf": "win",
+    "ps": "won",
+    "pp": "won",
+    "forms": [
+      "win",
+      "won",
+      "won"
+    ],
+    "pl": "wygrywać",
+    "example_en": "She won the game.",
+    "example_pl": "Ona wygrała grę."
+  },
+  {
+    "inf": "write",
+    "ps": "wrote",
+    "pp": "written",
+    "forms": [
+      "write",
+      "wrote",
+      "written"
+    ],
+    "pl": "pisać",
+    "example_en": "He wrote a letter.",
+    "example_pl": "On napisał list."
+  },
+  {
+    "inf": "arise",
+    "ps": "arose",
+    "pp": "arisen",
+    "forms": [
+      "arise",
+      "arose",
+      "arisen"
+    ],
+    "pl": "powstawać",
+    "example_en": "Problems arose.",
+    "example_pl": "Pojawiły się problemy."
+  },
+  {
+    "inf": "awake",
+    "ps": "awoke",
+    "pp": "awoken",
+    "forms": [
+      "awake",
+      "awoke",
+      "awoken"
+    ],
+    "pl": "budzić się",
+    "example_en": "He awoke suddenly.",
+    "example_pl": "On obudził się nagle."
+  },
+  {
+    "inf": "bet",
+    "ps": "bet",
+    "pp": "bet",
+    "forms": [
+      "bet",
+      "bet",
+      "bet"
+    ],
+    "pl": "zakładać się",
+    "example_en": "He bet on the race.",
+    "example_pl": "On założył się o wyścig."
+  },
+  {
+    "inf": "bleed",
+    "ps": "bled",
+    "pp": "bled",
+    "forms": [
+      "bleed",
+      "bled",
+      "bled"
+    ],
+    "pl": "krwawić",
+    "example_en": "He bled after the cut.",
+    "example_pl": "On krwawił po przecięciu."
+  },
+  {
+    "inf": "breed",
+    "ps": "bred",
+    "pp": "bred",
+    "forms": [
+      "breed",
+      "bred",
+      "bred"
+    ],
+    "pl": "hodować",
+    "example_en": "They bred horses.",
+    "example_pl": "Hodowali konie."
+  },
+  {
+    "inf": "burst",
+    "ps": "burst",
+    "pp": "burst",
+    "forms": [
+      "burst",
+      "burst",
+      "burst"
+    ],
+    "pl": "pękać",
+    "example_en": "The pipe burst.",
+    "example_pl": "Rurka pękła."
+  },
+  {
+    "inf": "cling",
+    "ps": "clung",
+    "pp": "clung",
+    "forms": [
+      "cling",
+      "clung",
+      "clung"
+    ],
+    "pl": "przylegać",
+    "example_en": "She clung to the rope.",
+    "example_pl": "Ona przytrzymała się liny."
+  },
+  {
+    "inf": "creep",
+    "ps": "crept",
+    "pp": "crept",
+    "forms": [
+      "creep",
+      "crept",
+      "crept"
+    ],
+    "pl": "pełzać",
+    "example_en": "He crept quietly.",
+    "example_pl": "Pełzał cicho."
+  },
+  {
+    "inf": "deal",
+    "ps": "dealt",
+    "pp": "dealt",
+    "forms": [
+      "deal",
+      "dealt",
+      "dealt"
+    ],
+    "pl": "radzić sobie",
+    "example_en": "He dealt with the problem.",
+    "example_pl": "Poradził sobie z problemem."
+  },
+  {
+    "inf": "dig",
+    "ps": "dug",
+    "pp": "dug",
+    "forms": [
+      "dig",
+      "dug",
+      "dug"
+    ],
+    "pl": "kopać",
+    "example_en": "They dug a hole.",
+    "example_pl": "Wykopali dziurę."
+  },
+  {
+    "inf": "dream",
+    "ps": "dreamt",
+    "pp": "dreamt",
+    "forms": [
+      "dream",
+      "dreamt",
+      "dreamt"
+    ],
+    "pl": "marzyć",
+    "example_en": "She dreamt last night.",
+    "example_pl": "Ona śniła wczoraj."
+  },
+  {
+    "inf": "forgive",
+    "ps": "forgave",
+    "pp": "forgiven",
+    "forms": [
+      "forgive",
+      "forgave",
+      "forgiven"
+    ],
+    "pl": "wybaczać",
+    "example_en": "She forgave him.",
+    "example_pl": "Ona mu wybaczyła."
+  },
+  {
+    "inf": "hang",
+    "ps": "hung",
+    "pp": "hung",
+    "forms": [
+      "hang",
+      "hung",
+      "hung"
+    ],
+    "pl": "wieszać",
+    "example_en": "He hung the picture.",
+    "example_pl": "On powiesił obraz."
+  },
+  {
+    "inf": "kneel",
+    "ps": "knelt",
+    "pp": "knelt",
+    "forms": [
+      "kneel",
+      "knelt",
+      "knelt"
+    ],
+    "pl": "klękać",
+    "example_en": "He knelt down.",
+    "example_pl": "On ukląkł."
+  },
+  {
+    "inf": "lay",
+    "ps": "laid",
+    "pp": "laid",
+    "forms": [
+      "lay",
+      "laid",
+      "laid"
+    ],
+    "pl": "kłaść",
+    "example_en": "She laid the table.",
+    "example_pl": "Ona nakryła do stołu."
+  },
+  {
+    "inf": "lead",
+    "ps": "led",
+    "pp": "led",
+    "forms": [
+      "lead",
+      "led",
+      "led"
+    ],
+    "pl": "prowadzić",
+    "example_en": "He led the team.",
+    "example_pl": "On prowadził zespół."
+  },
+  {
+    "inf": "lean",
+    "ps": "leant",
+    "pp": "leant",
+    "forms": [
+      "lean",
+      "leant",
+      "leant"
+    ],
+    "pl": "pochylać się",
+    "example_en": "He leant out of the window.",
+    "example_pl": "On wychylił się z okna."
+  },
+  {
+    "inf": "leap",
+    "ps": "leapt",
+    "pp": "leapt",
+    "forms": [
+      "leap",
+      "leapt",
+      "leapt"
+    ],
+    "pl": "skakać",
+    "example_en": "She leapt over the puddle.",
+    "example_pl": "Ona przeskoczyła przez kałużę."
+  },
+  {
+    "inf": "light",
+    "ps": "lit",
+    "pp": "lit",
+    "forms": [
+      "light",
+      "lit",
+      "lit"
+    ],
+    "pl": "zapalać",
+    "example_en": "He lit a candle.",
+    "example_pl": "On zapalił świecę."
+  },
+  {
+    "inf": "mistake",
+    "ps": "mistook",
+    "pp": "mistaken",
+    "forms": [
+      "mistake",
+      "mistook",
+      "mistaken"
+    ],
+    "pl": "mylić się",
+    "example_en": "I mistook the address.",
+    "example_pl": "Pomyliłem adres."
+  },
+  {
+    "inf": "overcome",
+    "ps": "overcame",
+    "pp": "overcome",
+    "forms": [
+      "overcome",
+      "overcame",
+      "overcome"
+    ],
+    "pl": "pokonać",
+    "example_en": "She overcame her fear.",
+    "example_pl": "Ona pokonała swój lęk."
+  },
+  {
+    "inf": "prove",
+    "ps": "proved",
+    "pp": "proven",
+    "forms": [
+      "prove",
+      "proved",
+      "proven"
+    ],
+    "pl": "udowodnić",
+    "example_en": "He proved his point.",
+    "example_pl": "Udowodnił swoją rację."
+  },
+  {
+    "inf": "quit",
+    "ps": "quit",
+    "pp": "quit",
+    "forms": [
+      "quit",
+      "quit",
+      "quit"
+    ],
+    "pl": "zrezygnować",
+    "example_en": "He quit his job.",
+    "example_pl": "On zrezygnował z pracy."
+  },
+  {
+    "inf": "seek",
+    "ps": "sought",
+    "pp": "sought",
+    "forms": [
+      "seek",
+      "sought",
+      "sought"
+    ],
+    "pl": "szukać",
+    "example_en": "They sought shelter.",
+    "example_pl": "Szukali schronienia."
+  },
+  {
+    "inf": "shed",
+    "ps": "shed",
+    "pp": "shed",
+    "forms": [
+      "shed",
+      "shed",
+      "shed"
+    ],
+    "pl": "zrzucać",
+    "example_en": "The tree shed its leaves.",
+    "example_pl": "Drzewo zrzuciło liście."
+  },
+  {
+    "inf": "shrink",
+    "ps": "shrank",
+    "pp": "shrunk",
+    "forms": [
+      "shrink",
+      "shrank",
+      "shrunk"
+    ],
+    "pl": "kurczyć się",
+    "example_en": "My sweater shrank.",
+    "example_pl": "Mój sweter się skurczył."
+  },
+  {
+    "inf": "sink",
+    "ps": "sank",
+    "pp": "sunk",
+    "forms": [
+      "sink",
+      "sank",
+      "sunk"
+    ],
+    "pl": "tonąć",
+    "example_en": "The ship sank.",
+    "example_pl": "Statek zatonął."
+  },
+  {
+    "inf": "slide",
+    "ps": "slid",
+    "pp": "slid",
+    "forms": [
+      "slide",
+      "slid",
+      "slid"
+    ],
+    "pl": "ślizgać się",
+    "example_en": "The vase slid off the shelf.",
+    "example_pl": "Wazon spadł z półki."
+  },
+  {
+    "inf": "smell",
+    "ps": "smelt",
+    "pp": "smelt",
+    "forms": [
+      "smell",
+      "smelt",
+      "smelt"
+    ],
+    "pl": "wąchać",
+    "example_en": "The room smelt strange.",
+    "example_pl": "Pokój pachniał dziwnie."
+  },
+  {
+    "inf": "split",
+    "ps": "split",
+    "pp": "split",
+    "forms": [
+      "split",
+      "split",
+      "split"
+    ],
+    "pl": "dzielić",
+    "example_en": "They split the bill.",
+    "example_pl": "Podzielili rachunek."
+  },
+  {
+    "inf": "spread",
+    "ps": "spread",
+    "pp": "spread",
+    "forms": [
+      "spread",
+      "spread",
+      "spread"
+    ],
+    "pl": "rozprzestrzeniać się",
+    "example_en": "The news spread quickly.",
+    "example_pl": "Wiadomość rozeszła się szybko."
+  },
+  {
+    "inf": "stand",
+    "ps": "stood",
+    "pp": "stood",
+    "forms": [
+      "stand",
+      "stood",
+      "stood"
+    ],
+    "pl": "stać",
+    "example_en": "He stood still.",
+    "example_pl": "Stał nieruchomo."
+  },
+  {
+    "inf": "stick",
+    "ps": "stuck",
+    "pp": "stuck",
+    "forms": [
+      "stick",
+      "stuck",
+      "stuck"
+    ],
+    "pl": "przyklejać",
+    "example_en": "It stuck to the surface.",
+    "example_pl": "Przywarło do powierzchni."
+  },
+  {
+    "inf": "sting",
+    "ps": "stung",
+    "pp": "stung",
+    "forms": [
+      "sting",
+      "stung",
+      "stung"
+    ],
+    "pl": "żąć",
+    "example_en": "He was stung by a bee.",
+    "example_pl": "Użądliła go pszczoła."
+  },
+  {
+    "inf": "stride",
+    "ps": "strode",
+    "pp": "stridden",
+    "forms": [
+      "stride",
+      "strode",
+      "stridden"
+    ],
+    "pl": "kroczyć",
+    "example_en": "She strode into the room.",
+    "example_pl": "Weszła do pokoju pewnym krokiem."
+  },
+  {
+    "inf": "strike",
+    "ps": "struck",
+    "pp": "struck",
+    "forms": [
+      "strike",
+      "struck",
+      "struck"
+    ],
+    "pl": "uderzyć",
+    "example_en": "The workers struck for higher pay.",
+    "example_pl": "Pracownicy rozpoczęli strajk."
+  },
+  {
+    "inf": "swear",
+    "ps": "swore",
+    "pp": "sworn",
+    "forms": [
+      "swear",
+      "swore",
+      "sworn"
+    ],
+    "pl": "przysięgać",
+    "example_en": "He swore to tell the truth.",
+    "example_pl": "Złożył przysięgę mówienia prawdy."
+  },
+  {
+    "inf": "sweep",
+    "ps": "swept",
+    "pp": "swept",
+    "forms": [
+      "sweep",
+      "swept",
+      "swept"
+    ],
+    "pl": "zamiatać",
+    "example_en": "She swept the floor.",
+    "example_pl": "Ona zamieciona podłogę."
+  },
+  {
+    "inf": "swell",
+    "ps": "swelled",
+    "pp": "swollen",
+    "forms": [
+      "swell",
+      "swelled",
+      "swollen"
+    ],
+    "pl": "puchnąć",
+    "example_en": "His ankle swelled after the injury.",
+    "example_pl": "Jego kostka spuchła po kontuzji."
+  },
+  {
+    "inf": "swing",
+    "ps": "swung",
+    "pp": "swung",
+    "forms": [
+      "swing",
+      "swung",
+      "swung"
+    ],
+    "pl": "huśtać się",
+    "example_en": "He swung on the swing.",
+    "example_pl": "Huśtał się na huśtawce."
+  },
+  {
+    "inf": "pay_x",
+    "ps": "paid",
+    "pp": "paid",
+    "forms": [
+      "pay",
+      "paid",
+      "paid"
+    ],
+    "pl": "płacić",
+    "example_en": "He paid the bill.",
+    "example_pl": "On zapłacił rachunek."
+  },
+  {
+    "inf": "forget_x",
+    "ps": "forgot",
+    "pp": "forgotten",
+    "forms": [
+      "forget",
+      "forgot",
+      "forgotten"
+    ],
+    "pl": "zapominać",
+    "example_en": "He forgot her birthday.",
+    "example_pl": "On zapomniał o jej urodzinach."
+  },
+  {
+    "inf": "swim_x",
+    "ps": "swam",
+    "pp": "swum",
+    "forms": [
+      "swim",
+      "swam",
+      "swum"
+    ],
+    "pl": "pływać",
+    "example_en": "We swam in the lake.",
+    "example_pl": "Pływaliśmy w jeziorze."
+  },
+  {
+    "inf": "light_x",
+    "ps": "lit",
+    "pp": "lit",
+    "forms": [
+      "light",
+      "lit",
+      "lit"
+    ],
+    "pl": "zapalać",
+    "example_en": "He lit a candle.",
+    "example_pl": "On zapalił świecę."
+  },
+  {
+    "inf": "lend_x",
+    "ps": "lent",
+    "pp": "lent",
+    "forms": [
+      "lend",
+      "lent",
+      "lent"
+    ],
+    "pl": "pożyczyć",
+    "example_en": "She lent me a book.",
+    "example_pl": "Ona pożyczyła mi książkę."
+  },
+  {
+    "inf": "draw_x",
+    "ps": "drew",
+    "pp": "drawn",
+    "forms": [
+      "draw",
+      "drew",
+      "drawn"
+    ],
+    "pl": "rysować",
+    "example_en": "She drew a picture.",
+    "example_pl": "Ona narysowała obrazek."
+  }
+]

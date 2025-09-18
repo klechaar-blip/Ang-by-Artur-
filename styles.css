@@ -1,0 +1,31 @@
+
+:root{--bg:#f3f6ff;--card:#ffffff;--accent:#2b6cff;--muted:#64748b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;color:#0f172a;background:var(--bg);display:flex;min-height:100vh;align-items:center;justify-content:center}
+.app{width:980px;max-width:96%;background:linear-gradient(#fff,#f8fbff);border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.08)}
+header h1{margin:0;font-size:20px}
+.subtitle{margin:6px 0 12px;color:var(--muted)}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.set{padding:8px 12px;border-radius:10px;border:1px solid rgba(43,108,255,0.12);background:transparent;cursor:pointer}
+.set.active{background:var(--accent);color:#fff}
+.mode{padding:8px 12px;border-radius:10px;border:1px solid #e6eefc;background:#fff;cursor:pointer}
+.mode.active{background:linear-gradient(90deg,#e6f0ff,#fff);border-color:var(--accent)}
+.switch{margin-left:auto;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+main{min-height:520px;border-radius:10px;padding:16px;background:linear-gradient(180deg,#fbfdff,#fff);border:1px solid rgba(15,23,42,0.03)}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+.flash-card{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.word{font-size:28px;font-weight:700}
+.meta{color:var(--muted);font-size:14px}
+.example{background:linear-gradient(90deg,#f7faff,#ffffff);padding:12px;border-radius:8px;border:1px solid #eef6ff;width:100%}
+.row{display:flex;gap:8px;align-items:center}
+.btn{padding:8px 12px;border-radius:10px;border:none;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.controls-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.list-table{width:100%;border-collapse:collapse}
+.list-table td,.list-table th{padding:8px;border-bottom:1px solid #f1f5f9;text-align:left}
+.progress{height:10px;background:#eef3ff;border-radius:999px;overflow:hidden;width:200px}
+.progress > i{display:block;height:100%;background:var(--accent);width:0%}
+@media(max-width:720px){
+  .app{padding:12px}
+  .word{font-size:22px}
+}
